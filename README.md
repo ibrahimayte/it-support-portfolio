@@ -1,4 +1,4 @@
-@"
+
 # Projet 3 — Active Directory & Gestion des Accès (ytecoly.com)
 
 - **Contrôleur de domaine :** WINSERV.ytecoly.com
